@@ -1,0 +1,15 @@
+\\1
+-- CREATE TABLE student (
+-- id INT PRIMARY KEY AUTO_INCREMENT,studentstudent
+-- name VARCHAR(100) NOT NULL,
+-- email VARCHAR(100) UNIQUE,
+-- age INT,
+-- course VARCHAR(100)
+-- );
+-- desc student;
+-- INSERT INTO student(name, email, age, course)
+-- VALUES
+-- ('Keerthi', 'keerthi@gmail.com', 22, 'java'),
+-- ('Kavi', 'kavi@gmail.com', 23, 'python');
+ -- select * from student;
+

@@ -1,0 +1,35 @@
+//5
+-- CREATE DATABASE HouseNB;
+ --  USE HouseNB;
+ --  CREATE TABLE Data ( 
+--    name VARCHAR(50),
+--    pin_code VARCHAR(50)
+--    );
+--  INSERT INTO Data
+--    (name, pin_code)
+--     VALUES
+--     ('keerthi', '12345'),
+--   ('kavi', '23456'),
+--   ('sita', '12435');
+ -- select * from Data;
+-- select name,pin_code from Data;
+ -- set sql_safe_updates=0;
+-- UPDATE Data
+--  SET pin_code=99123
+--  WHERE name= 'sita' ;
+--   select * from Data;
+--   set sql_safe_updates=1; 
+--  DELETE FROM Data WHERE name = 'kavi';
+--   select * from Data;
+ -- ALTER TABLE Data 
+--  ADD email VARCHAR(100);
+--   select * from Data;
+-- ALTER TABLE Data
+-- MODIFY name VARCHAR(80);
+-- desc Data;
+ -- ALTER TABLE Data
+--    RENAME COLUMN name to Student_name;
+--    desc Data;
+-- ALTER TABLE Datastudentdata
+ -- DROP COLUMN email;
+

@@ -1,0 +1,11 @@
+//10
+-- CREATE TABLE Employee(
+-- emp_id INT PRIMARY KEY,
+-- emp_name Varchar(50),
+-- city VARCHAR(50) DEFAULT 'ATP'
+-- );
+-- INSERT INTO Employee
+-- (emp_id,emp_name)
+-- VALUES
+-- (101,'RAHUL');
+desc Employee;

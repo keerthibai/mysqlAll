@@ -1,0 +1,63 @@
+//6
+-- CREATE DATABASE CompanyDB
+-- USE CompanyDB;
+--  CREATE TABLE Employee (
+--     employee_id INT PRIMARY KEY,
+--      name VARCHAR(50),
+--     age INT,
+--      salary DECIMAL(10,2),
+--      department VARCHAR(50)
+--  );
+
+--  INSERT INTO Employee VALUES
+--  (1011, 'keerthi', 21, 30000, 'IT'),
+--  (1012, 'kavi', 22, 35000, 'HR'),
+--  (1013, 'swathi', 31, 40000, 'Finance'),
+--  (1014, 'sita', 32, 32000, 'IT'),
+--  (1015, 'rika', 21, 38000, 'Marketing');
+--  SELECT * FROM Employee;
+ -- UPDATE Employee 
+--  SET salary = 45000
+-- WHERE employee_id = 1013;
+--  SELECT * FROM Employee;
+
+ -- ALTER TABLE Employee
+--  ADD email VARCHAR(100);
+--  SELECT * FROM Employee;
+--  DELETE FROM Employee
+--  WHERE employee_id = 1015;
+--  SELECT * FROM Employee;
+SELECT
+--       e.emp_name,
+--     d.dept_name
+--  FROM Employee e
+--  RIGHT JOIN department d
+--  ON e.dept_id=d.dept_id;
+
+-- SELECT
+-- e.emp_name,
+-- d.dept_name
+-- FROM Employee e
+-- LEFT JOIN department d
+-- ON e.dept_id=d.dept_id
+-- UNION 
+-- SELECT 
+-- e.emp_name,
+-- d.dept_name
+-- FROM Employee e
+--  RIGHT JOIN department d
+--  ON e.dept_id=d.dept_id;
+-- SELECT emp_name, salary
+-- FROM Employee
+-- WHERE salary > (
+-- SELECT AVG(salary)
+-- FROM Employee
+-- );
+-- SELECT emp_name,dept_id
+-- FROM Employee
+-- WHERE dept_id IN(
+-- SELECT dept_id
+-- FROM Department
+-- WHERE dept_name IN ('IT','HR')
+-- );
+

@@ -1,0 +1,15 @@
+//2
+ -- CREATE DATABASE student_db ;
+ 
+ -- use student_db;
+--  CREATE TABLE student (
+--  roll_number INT PRIMARY KEY,
+-- --  name VARCHAR(100),
+-- -- --  marks DOUBLE NOT NULL
+-- -- -- );
+--  desc student;
+-- INSERT INTO student(roll_number, name, marks)
+-- VALUES
+-- (101, 'Keerthi', 22 ),
+-- (102, 'Kavi', 23)
+select * from student;

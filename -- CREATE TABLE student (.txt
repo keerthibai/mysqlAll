@@ -1,0 +1,564 @@
+\\1
+-- CREATE TABLE student (
+-- id INT PRIMARY KEY AUTO_INCREMENT,studentstudent
+-- name VARCHAR(100) NOT NULL,
+-- email VARCHAR(100) UNIQUE,
+-- age INT,
+-- course VARCHAR(100)
+-- );
+-- desc student;
+-- INSERT INTO student(name, email, age, course)
+-- VALUES
+-- ('Keerthi', 'keerthi@gmail.com', 22, 'java'),
+-- ('Kavi', 'kavi@gmail.com', 23, 'python');
+ -- select * from student;
+
+
+//2
+ -- CREATE DATABASE student_db ;
+ 
+ -- use student_db;
+--  CREATE TABLE student (
+--  roll_number INT PRIMARY KEY,
+-- --  name VARCHAR(100),
+-- -- --  marks DOUBLE NOT NULL
+-- -- -- );
+--  desc student;
+-- INSERT INTO student(roll_number, name, marks)
+-- VALUES
+-- (101, 'Keerthi', 22 ),
+-- (102, 'Kavi', 23)
+select * from student;
+
+day 2
+sql
+
+//3
+ CREATE DATABASE CollegeDB;
+--  USE CollegeDB;
+-- CREATE TABLE Student (
+-- student_id INT,
+-- name VARCHAR(50),
+-- age INT,aaaa
+-- marks DECIMAL(5,2)
+-- );
+-- INSERT INTO Student
+-- (student_id, name, age, marks)
+-- VALUES
+-- (101, 'keerthi', 21, 8.5),
+-- (102, 'kavi', 20, 9.0),
+-- (103, 'sita', 22, 9.5);
+-- select * from Student;
+-- select name,marks from Student;
+-- set sql_safe_updates=0;
+--   UPDATE Student
+--  SET marks=9.8
+--   WHERE student_id = 101 ;
+-- select * from Student;
+ -- DELETE FROM student 
+--  WHERE student_id = 103;
+--  set sql_safe_updates=1;
+--  select * from Student;
+ -- ALTER TABLE Student 
+--  ADD email VARCHAR(100);
+-- select * from Student;
+
+
+//4
+-- CREATE TABLE Department(
+--  dept_id INT PRIMARY KEY,
+--  dept_name VARCHAR(50)
+--  );
+--  
+-- CREATE TABLE Employee(
+-- emp_id INT PRIMARY KEY,
+-- emp_name VARCHAR(50),
+-- salary DECIMAL(10,2),
+-- dept_id INT,
+-- FOREIGN KEY (dept_id)
+-- REFERENCES Department(dept_id)
+-- );
+
+-- INSERT INTO department
+-- VALUES
+-- (10,'IT'),
+-- (20,'HR'),
+-- (30,'Finance');
+-- INSERT INTO Employee 
+-- VALUES
+-- (101, 'Rahul', 40000, 10),
+-- (102, 'Priya', 45000, 10),
+-- (103, 'Kiran', 35000, 20),
+-- (104, 'Sneha', 50000, 30);
+SELECT 
+e.emp_name,
+d.dept_name
+FROM Employee e
+JOIN Department d
+ON e.dept_id = d.dept_id;
+
+
+-- ALTER TABLE Student
+-- MODIFY name VARCHAR(50);
+-- desc Student;
+ -- ALTER TABLE Studentstudent
+--   RENAME COLUMN name to Student_name;
+--   desc Student;
+ALTER TABLE student
+DROP COLUMN email;
+
+
+
+//5
+-- CREATE DATABASE HouseNB;
+ --  USE HouseNB;
+ --  CREATE TABLE Data ( 
+--    name VARCHAR(50),
+--    pin_code VARCHAR(50)
+--    );
+--  INSERT INTO Data
+--    (name, pin_code)
+--     VALUES
+--     ('keerthi', '12345'),
+--   ('kavi', '23456'),
+--   ('sita', '12435');
+ -- select * from Data;
+-- select name,pin_code from Data;
+ -- set sql_safe_updates=0;
+-- UPDATE Data
+--  SET pin_code=99123
+--  WHERE name= 'sita' ;
+--   select * from Data;
+--   set sql_safe_updates=1; 
+--  DELETE FROM Data WHERE name = 'kavi';
+--   select * from Data;
+ -- ALTER TABLE Data 
+--  ADD email VARCHAR(100);
+--   select * from Data;
+-- ALTER TABLE Data
+-- MODIFY name VARCHAR(80);
+-- desc Data;
+ -- ALTER TABLE Data
+--    RENAME COLUMN name to Student_name;
+--    desc Data;
+-- ALTER TABLE Datastudentdata
+ -- DROP COLUMN email;
+
+//6
+-- CREATE DATABASE CompanyDB
+-- USE CompanyDB;
+--  CREATE TABLE Employee (
+--     employee_id INT PRIMARY KEY,
+--      name VARCHAR(50),
+--     age INT,
+--      salary DECIMAL(10,2),
+--      department VARCHAR(50)
+--  );
+
+--  INSERT INTO Employee VALUES
+--  (1011, 'keerthi', 21, 30000, 'IT'),
+--  (1012, 'kavi', 22, 35000, 'HR'),
+--  (1013, 'swathi', 31, 40000, 'Finance'),
+--  (1014, 'sita', 32, 32000, 'IT'),
+--  (1015, 'rika', 21, 38000, 'Marketing');
+--  SELECT * FROM Employee;
+ -- UPDATE Employee 
+--  SET salary = 45000
+-- WHERE employee_id = 1013;
+--  SELECT * FROM Employee;
+
+ -- ALTER TABLE Employee
+--  ADD email VARCHAR(100);
+--  SELECT * FROM Employee;
+--  DELETE FROM Employee
+--  WHERE employee_id = 1015;
+--  SELECT * FROM Employee;
+
+
+---SELECT
+--       e.emp_name,
+--     d.dept_name
+--  FROM Employee e
+--  RIGHT JOIN department d
+--  ON e.dept_id=d.dept_id;
+--SELECT 
+--e.emp_name,
+--d.dept_name
+--FROM Employee e
+--RIGHT JOIN Department d
+--ON e.dept_id=d.dept_id;
+--SELECT
+--e.emp_name,
+--d.dept_name
+--FROM Employee e
+--LEFT JOIN Department d
+--ON e.dept_id = d.dept_id
+
+-- SELECT emp_name,dept_id
+-- FROM Employee
+-- WHERE dept_id IN(
+-- SELECT dept_id
+-- FROM Department
+-- WHERE dept_name IN ('IT','HR')
+-- );
+
+--UNION
+
+--SELECT 
+--e.emp_name,
+--d.dept_name
+--FROM Employee e
+--RIGHT JOIN Department d
+--ON e.dept_id=d.dept_id;
+--SELECT emp_name, salary
+--FROM Employee
+--WHERE salary > (
+--SELECT AVG(salary)
+--FROM Employee
+--);
+
+
+
+//7
+-- CREATE DATABASE passportdb;
+ -- CREATE TABLE Person (
+--     person_id INT PRIMARY KEY,
+--     name VARCHAR(100)
+-- );
+
+-- CREATE TABLE Passport (
+--     passport_id INT PRIMARY KEY,
+--     passport_number VARCHAR(20),
+--     person_id INT UNIQUE,
+--     FOREIGN KEY (person_id)
+--     REFERENCES Person(person_id)
+-- );
+
+-- INSERT into Person
+-- VALUES
+-- (1,'Rahul'),
+-- (2,'priya');
+
+-- INSERT INTO Passport
+-- VALUES
+-- (101,'IND1234',1),
+-- (102,'IND4756',2);
+select *from Passport;
+
+
+
+
+//8
+-- CREATE TABLE Student(
+-- student_id INT,
+-- name VARCHAR(50),
+-- email VARCHAR(100) UNIQUE
+-- );
+-- INSERT INTO Student
+-- VALUES (101,'Rahul','rahul@gmial.com');
+-- INSERT INTO Student
+-- VALUES (102,'priya','rahul@gmail.com);
+desc Student;
+
+
+//9
+-- CREATE TABLE Student(
+-- student_id INT,
+-- name VARCHAR(50) NOT NULL,
+-- age INT
+-- );
+-- INSERT INTO Student
+-- VALUES (101,'Rahul',21);
+-- INSERT INTO Student
+-- VALUES (102,NULL,22);
+desc Student;
+
+
+//10
+-- CREATE TABLE Employee(
+-- emp_id INT PRIMARY KEY,
+-- emp_name Varchar(50),
+-- city VARCHAR(50) DEFAULT 'ATP'
+-- );
+-- INSERT INTO Employee
+-- (emp_id,emp_name)
+-- VALUES
+-- (101,'RAHUL');
+desc Employee;
+
+
+
+//11
+-- CREATE DATABASE CompanyDB;
+
+-- USE CompanyDB;
+-- CREATE TABLE Department (
+--     dept_id INT PRIMARY KEY,
+--     dept_name VARCHAR(50),
+--     location VARCHAR(50)
+-- );
+-- INSERT INTO Department VALUES
+-- (1, 'IT', 'Bangalore'),
+-- (2, 'HR', 'Hyderabad'),
+-- (3, 'Finance', 'Chennai'),
+-- (4, 'Marketing', 'Mumbai'),
+-- (5, 'Sales', 'Delhi');
+-- CREATE TABLE Employee (
+--     emp_id INT PRIMARY KEY,
+--     emp_name VARCHAR(50),
+--     salary DECIMAL(10,2),
+--     age INT,
+--     dept_id INT,
+--     manager_id INT,
+--     city VARCHAR(50),
+--     FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
+-- );
+-- INSERT INTO Employee VALUES
+-- (101, 'Rahul', 60000, 25, 1, NULL, 'Bangalore'),
+-- (102, 'Priya', 75000, 28, 1, 101, 'Bangalore'),
+-- (103, 'Kiran', 45000, 24, 2, 101, 'Hyderabad'),
+-- (104, 'Sneha', 90000, 30, 3, NULL, 'Chennai'),
+-- (105, 'Arjun', 55000, 26, 2, 103, 'Hyderabad'),
+-- (106, 'Meena', 80000, 29, 3, 104, 'Chennai'),
+-- (107, 'Vijay', 40000, 23, 4, NULL, 'Mumbai'),
+-- (108, 'Ananya', 95000, 32, 1, 102, 'Bangalore'),
+-- (109, 'Ravi', 50000, 27, 5, NULL, 'Delhi'),
+-- (110, 'Divya', 70000, 28, 5, 109, 'Delhi');
+
+
+SELECT dept_id, COUNT(*) AS total_employees
+FROM Employee
+GROUP BY dept_id;
+
+
+//12
+ USE companydb2;
+-- CREATE TABLE Department(
+-- dept_id INT PRIMARY KEY,
+-- dept_name VARCHAR(100),
+-- location VARCHAR(100)
+-- );
+-- INSERT INTO Department VALUES
+-- (1,'It','Banglore'),
+-- (2,'HR','Hyderabad'),
+-- (3,'Finance','Chennai'),
+-- (4,'Marketing','Mumbai'),
+-- (5,'Sales','Delhi');
+-- CREATE TABLE Employee(
+-- emp_id INT PRIMARY KEY,
+-- emp_name VARCHAR(100),
+-- salary DECIMAL(10,2),
+-- age INT,
+-- dept_id INT,
+-- employee_id INT,
+-- city VARCHAR(50),
+-- FOREIGN KEY (dept_id) REFERENCES Department(dept_id)
+-- );
+-- INSERT INTO Employee VALUES
+-- (101,'Rahul',60000,25,1,NULL,'Banglore'),
+-- (102,'Priya',75000,28,1,101,'Banglore'),
+-- (103,'Kiran',45000,24,2,101,'Hyderabad'),
+-- (104,'Sneha',90000,30,3,NULL,'Chennai'),
+-- (105,'Arjun',55000,26,2,103,'Hderabad'),
+-- (106,'Meena',80000,29,3,104,'Chennai'),
+-- (107,'Vijay',40000,23,4,NULL,'Mumbai'),
+-- (108,'Ananya',95000,32,1,102,'Banglore'),
+-- (109,'Ravi',50000,27,5,NULL,'Delhi'),
+-- (110,'Divya',70000,28,5,109,'Delhi');
+-- SELECT dept_id, COUNT(*) AS total_employees
+-- FROM Employee
+-- GROUP BY dept_id;
+-- SELECT dept_id,count(*) AS total_employees
+-- FROM Employee
+-- GROUP BY dept_id
+-- HAVING COUNT(*) >2;
+-- SELECT *
+-- FROM Employee 
+-- ORDER BY Salary DESC;
+-- SELECT *
+-- FROM Employee 
+-- ORDER BY Salary ASC;
+-- SELECT DISTINCT city 
+-- FROM Employee;
+-- SELECT emp_name ,salary,
+-- CASE 
+--   WHEN salary >= 80000 THEN 'HIGH SALARY'
+--   WHEN salary >= 50000 THEN 'MEDIUM SALARY'
+--   END AS salary_category
+--   FROM Employee;
+-- SELECT emp_name, salary
+-- From Employee
+-- ORDER BY salary DESC
+-- LIMIT 3;
+-- SELECT
+--    COUNT(*) AS total_employees,
+--     SUM(salary) AS total_salary,
+--     AVG(salary) AS average_salary,
+--     MAX(salary) AS highest_salary,
+--     MIN(salary) AS lowest_salary
+--     FROM Employee;
+
+-- SELECT 
+--      emp_name,
+--      salary,
+--      ROW_NUMBER() OVER (ORDER BY salary DESC) AS row_num
+-- FROM Employee;
+
+-- SELECT 
+--       emp_name,
+--       salary,
+--      RANK() OVER (ORDER BY salary ASC) AS salary_rank
+-- FROM Employee;
+SELECT 
+      emp_name,
+      dept_id,
+       salary,
+      RANK() OVER (
+         PARTITION BY dept_id
+         ORDER BY salary DESC
+      ) AS dept_rank
+ FROM Employee;
+SELECT 
+  e.emp_id,
+  e.emp_name,
+  d.dept_name
+  FROM Employee  e
+  INNER JOIN Department d
+  ON e.dept_id=d.dept_id;
+ SELECT 
+    e.emp_name,
+    d.dept_name
+  FROM Employee  e
+  LEFT JOIN Department d
+  ON e.dept_id=d.dept_id;
+
+
+
+//13
+-- CREATE  DATABASE collegedatamangement ;
+-- USE collegedatamangement;
+--  CREATE TABLE Student(
+--  student_id INT,
+--  name VARCHAR(50),
+--  age INT,
+--  marks DECIMAL(5,2)
+--  );
+ -- INSERT INTO Student(student_id,name,age,marks)
+--  VALUES
+--  (101,'Rahul',21,85),
+--  (102,'priya',22,90),
+--  (103,'kiran',20,78),
+--  (104,'sneha',21,95);
+--  select * from Student;
+-- select name,marks from Student
+ -- set sql_safe_updates=1;
+--   UPDATE Student
+--  SET marks=92
+--  WHERE student_id=101;
+--  select * from Student;
+-- set sql_safe_updates=1;
+-- DELETE FROM Student
+--  WHERE student_id=103;
+-- select * from Student;
+--  ALTER TABLE Student
+--  ADD email VARCHAR(100);
+ -- ALTER TABLE Student 
+--  MODIFY name VARCHAR(50);
+--  select * from Student;
+ -- desc Student;
+  -- ALTER TABLE Student
+--  RENAME COLUMN name TO student_name;
+--  desc Student;
+-- select * from Student;
+--   ALTER TABLE Student
+--  DROP COLUMN email;
+ -- desc Student;
+
+
+
+//14
+-- CREATE DATABASE CollegeManagementDB;
+-- use CollegeManagementDB;
+ -- CREATE TABLE Depatment(
+--  dept_id INT PRIMARY KEY,
+--  dept_name VARCHAR(50) NOT NULL UNIQUE
+--  );
+--  CREATE TABLE Student(
+--  student_id INT PRIMARY KEY,
+--  student_name VARCHAR(50) NOT NULL,
+--  age INT CHECK(age>=17),
+--  email VARCHAR(100) UNIQUE,
+--  dept_id INT,
+--  FOREIGN KEY (dept_id)
+--  REFERENCES Depatment(dept_id)
+--  );
+-- CREATE TABLE Course(
+--  course_id INT PRIMARY KEY,
+--  course_name VARCHAR(50) NOT NULL,
+--  fee DECIMAL(10, 2) DEFAULT 0
+--  );
+--  CREATE TABLE Enrollment(
+--  enrollment_id INT PRIMARY KEY,
+--  student_id INT,
+--  course_id INT,
+--  enrollment_date DATE DEFAULT(CURRENT_DATE),
+--  FOREIGN KEY(student_id)
+--  REFERENCES Student(student_id),
+
+--  FOREIGN KEY(course_id)
+--  REFERENCES Course(course_id),
+
+--  UNIQUE (student_id, course_id)
+--  );
+--  INSERT INTO Depatment VALUES
+-- (10, 'Computer Science'),
+-- (20, 'Information Science'),
+-- (30, 'Electrinics');
+ -- INSERT INTO Student VALUES
+--  (101, 'Rahul', 21, 'rahul@gmail.com', 10),
+--  (102, 'Priya', 22, 'priya@gmail.com', 20),
+--  (103, 'Kiran', 20, 'kiran@gmail.com', 10),
+--  (104, 'Sneha', 21, 'sneha@gmail.com', 30);
+-- select * from Student;
+ -- INSERT INTO Course VALUES
+--  (1, 'Java', 5000),
+--  (2, 'Python', 4000),
+--  (3, 'SQL', 3000);
+  -- INSERT INTO Enrollment(enrollment_id, student_id, course_id)
+--   VALUES
+--   (1, 101, 1),
+--   (2, 101, 3),
+--   (3, 102, 2),
+--   (4, 103, 1),
+-- (5, 104,3);
+
+-- SELECT
+-- s.student_name,
+-- d.dept_name
+-- FROM Student s 
+-- JOIN Depatment d
+-- ON s.dept_id=d.dept_id;
+-- SELECT
+-- e.emp_name,
+-- d.dept_name
+-- FROM Employee e
+-- LEFT JOIN department d
+-- ON e.dept_id=d.dept_id
+-- UNION 
+-- SELECT 
+-- e.emp_name,
+-- d.dept_name
+-- FROM Employee e
+--  RIGHT JOIN department d
+--  ON e.dept_id=d.dept_id;
+-- SELECT emp_name, salary
+-- FROM Employee
+-- WHERE salary > (
+-- SELECT AVG(salary)
+-- FROM Employee
+-- );
+
+
+
+
+

@@ -1,0 +1,39 @@
+//13
+-- CREATE  DATABASE collegedatamangement ;
+-- USE collegedatamangement;
+--  CREATE TABLE Student(
+--  student_id INT,
+--  name VARCHAR(50),
+--  age INT,
+--  marks DECIMAL(5,2)
+--  );
+ -- INSERT INTO Student(student_id,name,age,marks)
+--  VALUES
+--  (101,'Rahul',21,85),
+--  (102,'priya',22,90),
+--  (103,'kiran',20,78),
+--  (104,'sneha',21,95);
+--  select * from Student;
+-- select name,marks from Student
+ -- set sql_safe_updates=1;
+--   UPDATE Student
+--  SET marks=92
+--  WHERE student_id=101;
+--  select * from Student;
+-- set sql_safe_updates=1;
+-- DELETE FROM Student
+--  WHERE student_id=103;
+-- select * from Student;
+--  ALTER TABLE Student
+--  ADD email VARCHAR(100);
+ -- ALTER TABLE Student 
+--  MODIFY name VARCHAR(50);
+--  select * from Student;
+ -- desc Student;
+  -- ALTER TABLE Student
+--  RENAME COLUMN name TO student_name;
+--  desc Student;
+-- select * from Student;
+--   ALTER TABLE Student
+--  DROP COLUMN email;
+ -- desc Student;

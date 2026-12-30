@@ -1,0 +1,30 @@
+//3
+ CREATE DATABASE CollegeDB;
+--  USE CollegeDB;
+-- CREATE TABLE Student (
+-- student_id INT,
+-- name VARCHAR(50),
+-- age INT,aaaa
+-- marks DECIMAL(5,2)
+-- );
+-- INSERT INTO Student
+-- (student_id, name, age, marks)
+-- VALUES
+-- (101, 'keerthi', 21, 8.5),
+-- (102, 'kavi', 20, 9.0),
+-- (103, 'sita', 22, 9.5);
+-- select * from Student;
+-- select name,marks from Student;
+-- set sql_safe_updates=0;
+--   UPDATE Student
+--  SET marks=9.8
+--   WHERE student_id = 101 ;
+-- select * from Student;
+ -- DELETE FROM student 
+--  WHERE student_id = 103;
+--  set sql_safe_updates=1;
+--  select * from Student;
+ -- ALTER TABLE Student 
+--  ADD email VARCHAR(100);
+-- select * from Student;
+
